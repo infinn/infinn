@@ -70,7 +70,7 @@ text, tspan {white-space: pre;}
 <tspan class="key" x="610" y="410">1M</tspan>:<tspan class="cc"> ......................... </tspan><tspan class="delColor" id="share-month">-4.18%</tspan>
 <tspan class="key" x="610" y="430">YTD</tspan>:<tspan class="cc"> ....................... </tspan><tspan class="addColor" id="share-ytd">+41.56%</tspan>
 <tspan class="key" x="610" y="450">ALL</tspan>:<tspan class="cc"> ....................... </tspan><tspan class="addColor" id="share-all">+31.00%</tspan>
-<tspan class="key" x="610" y="490">Last</tspan>.<tspan class="key">Update</tspan>:<tspan class="cc"> ............ </tspan><tspan class="share" id="date">2026-12-24</tspan>
+<tspan class="key" x="610" y="490">Last</tspan>.<tspan class="key">Update</tspan>:<tspan class="cc"> ............ </tspan><tspan class="share" id="date">2026-12-25</tspan>
 </text>
 
 </svg>
